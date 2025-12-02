@@ -11,8 +11,8 @@ import (
 	"math/big"
 	"testing"
 
-	"mz.attahri.com/jose"
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose"
+	"mz.attahri.com/code/jose/jws"
 )
 
 // RFC 7520: Examples of Protecting Content Using JSON Object Signing and Encryption

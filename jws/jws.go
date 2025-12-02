@@ -68,7 +68,7 @@ import (
 	"io"
 	"strings"
 
-	"mz.attahri.com/jose"
+	"mz.attahri.com/code/jose"
 )
 
 // ErrUnsupportedAlgorithm is the error returned when

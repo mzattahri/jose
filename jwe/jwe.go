@@ -55,7 +55,7 @@ import (
 	"fmt"
 	"strings"
 
-	"mz.attahri.com/jose"
+	"mz.attahri.com/code/jose"
 )
 
 // Errors returned by this package.

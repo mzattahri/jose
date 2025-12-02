@@ -6,7 +6,7 @@ import (
 	"crypto/rand"
 	"maps"
 
-	"mz.attahri.com/jose"
+	"mz.attahri.com/code/jose"
 )
 
 type eddsaSigner struct {

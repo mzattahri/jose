@@ -57,9 +57,9 @@ import (
 	"math"
 	"math/big"
 
-	"mz.attahri.com/jose"
-	"mz.attahri.com/jose/jwe"
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose"
+	"mz.attahri.com/code/jose/jwe"
+	"mz.attahri.com/code/jose/jws"
 )
 
 // Key type constants as defined in RFC 7517.

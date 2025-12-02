@@ -5,7 +5,7 @@ import (
 	"crypto/rand"
 	"testing"
 
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose/jws"
 )
 
 func TestEdDSA(t *testing.T) {

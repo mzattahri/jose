@@ -7,7 +7,7 @@ import (
 	_ "crypto/sha512" // crypto.SHA384, crypto.SHA512
 	"maps"
 
-	"mz.attahri.com/jose"
+	"mz.attahri.com/code/jose"
 )
 
 var hmacAlgorithms = map[crypto.Hash]string{

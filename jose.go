@@ -4,9 +4,9 @@
 // This package provides the shared primitives used by the subpackages.
 // Most users should import those packages directly:
 //
-//   - [mz.attahri.com/jose/jws]: Sign and verify data using JWS
-//   - [mz.attahri.com/jose/jwe]: Encrypt and decrypt data using JWE
-//   - [mz.attahri.com/jose/jwk]: Work with JSON Web Keys
+//   - [mz.attahri.com/code/jose/jws]: Sign and verify data using JWS
+//   - [mz.attahri.com/code/jose/jwe]: Encrypt and decrypt data using JWE
+//   - [mz.attahri.com/code/jose/jwk]: Work with JSON Web Keys
 //
 // # Signing (JWS)
 //

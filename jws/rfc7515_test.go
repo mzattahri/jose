@@ -7,8 +7,8 @@ import (
 	"crypto/sha256"
 	"testing"
 
-	"mz.attahri.com/jose"
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose"
+	"mz.attahri.com/code/jose/jws"
 )
 
 // RFC 7515 Appendix A.1: Example JWS Using HMAC SHA-256

@@ -8,7 +8,7 @@ import (
 	"crypto/rsa"
 	"testing"
 
-	"mz.attahri.com/jose/jwe"
+	"mz.attahri.com/code/jose/jwe"
 )
 
 func TestPublicKey_Encrypter_RSA(t *testing.T) {

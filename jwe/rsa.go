@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"hash"
 
-	"mz.attahri.com/jose"
+	"mz.attahri.com/code/jose"
 )
 
 // RSA-OAEP algorithm identifiers.

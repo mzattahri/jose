@@ -7,7 +7,7 @@ import (
 	_ "crypto/sha256"
 	_ "crypto/sha512"
 
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose/jws"
 )
 
 func TestHMAC(t *testing.T) {

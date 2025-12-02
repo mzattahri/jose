@@ -4,7 +4,7 @@ import (
 	"encoding/json/v2"
 	"fmt"
 
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose/jws"
 )
 
 // Set represents a JWK Set (JWKS) as defined in RFC 7517.

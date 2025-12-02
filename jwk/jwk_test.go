@@ -12,9 +12,9 @@ import (
 	"math/big"
 	"testing"
 
-	"mz.attahri.com/jose"
-	"mz.attahri.com/jose/jwk"
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose"
+	"mz.attahri.com/code/jose/jwk"
+	"mz.attahri.com/code/jose/jws"
 )
 
 func TestECDSARoundTrip(t *testing.T) {

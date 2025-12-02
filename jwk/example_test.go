@@ -10,8 +10,8 @@ import (
 	"fmt"
 	"log"
 
-	"mz.attahri.com/jose/jwk"
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose/jwk"
+	"mz.attahri.com/code/jose/jws"
 )
 
 func Example_signAndVerify() {

@@ -9,7 +9,7 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	"mz.attahri.com/jose"
+	"mz.attahri.com/code/jose"
 )
 
 // ECDH-ES algorithm identifiers.

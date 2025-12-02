@@ -7,7 +7,7 @@ import (
 	"encoding/json/v2"
 	"testing"
 
-	"mz.attahri.com/jose/jwk"
+	"mz.attahri.com/code/jose/jwk"
 )
 
 // RFC 7517: JSON Web Key (JWK)

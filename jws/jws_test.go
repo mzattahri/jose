@@ -6,8 +6,8 @@ import (
 	"errors"
 	"testing"
 
-	"mz.attahri.com/jose"
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose"
+	"mz.attahri.com/code/jose/jws"
 )
 
 var payload = []byte("hello, world!")

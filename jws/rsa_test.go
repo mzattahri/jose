@@ -6,7 +6,7 @@ import (
 	"crypto/rsa"
 	"testing"
 
-	"mz.attahri.com/jose/jws"
+	"mz.attahri.com/code/jose/jws"
 )
 
 func TestRSA(t *testing.T) {

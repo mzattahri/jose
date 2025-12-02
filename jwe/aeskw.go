@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	"mz.attahri.com/jose"
+	"mz.attahri.com/code/jose"
 )
 
 // AES Key Wrap algorithm identifiers.

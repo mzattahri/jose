@@ -3,7 +3,7 @@ package jwe
 import (
 	"fmt"
 
-	"mz.attahri.com/jose"
+	"mz.attahri.com/code/jose"
 )
 
 // directEncrypter implements direct key agreement where the shared symmetric key
